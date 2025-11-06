@@ -14,9 +14,7 @@
     "@elysiajs/cors": "^1.3.3",
     "better-auth": "catalog:",
     "dotenv": "catalog:",
-    "zod": "catalog:",
-    "@tindahanlabs/auth": "workspace:*",
-    "@tindahanlabs/db": "workspace:*"
+    "zod": "catalog:"
   },
   "devDependencies": {
     "typescript": "catalog:",

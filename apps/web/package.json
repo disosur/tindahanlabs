@@ -28,8 +28,7 @@
     "zod": "catalog:",
     "@tanstack/react-query": "^5.85.5",
     "better-auth": "catalog:",
-    "@polar-sh/better-auth": "catalog:",
-    "@tindahanlabs/auth": "workspace:*"
+    "@polar-sh/better-auth": "catalog:"
   },
   "devDependencies": {
     "@tanstack/react-router-devtools": "^1.114.27",
